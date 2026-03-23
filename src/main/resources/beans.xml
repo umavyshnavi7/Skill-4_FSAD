@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Constructor Injection -->
+    <bean id="studentConstructor" class="com.student.Student">
+        <constructor-arg value="101" type="int"/>
+        <constructor-arg value="Alice" type="String"/>
+        <constructor-arg value="Computer Science" type="String"/>
+        <constructor-arg value="2" type="int"/>
+    </bean>
+
+    <!-- Constructor + Setter Injection -->
+    <bean id="studentSetter" class="com.student.Student">
+        <constructor-arg value="102" type="int"/>
+        <constructor-arg value="Bob" type="String"/>
+        <constructor-arg value="Electronics" type="String"/>
+        <constructor-arg value="1" type="int"/>
+        <!-- Setter Injection overrides constructor values -->
+        <property name="course" value="Mechanical Engineering"/>
+        <property name="year" value="3"/>
+    </bean>
+
+</beans>
