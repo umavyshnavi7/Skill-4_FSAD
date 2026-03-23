@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spring DI - Student Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">🌱 Spring DI</div>
+      <h1>Student Dependency Injection</h1>
+      <p class="subtitle">Constructor &amp; Setter Injection — XML &amp; Annotation</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Config Toggle -->
+    <section class="toggle-section">
+      <div class="toggle-group">
+        <button class="toggle-btn active" id="btn-xml" onclick="switchConfig('xml')">
+          📄 XML Configuration
+        </button>
+        <button class="toggle-btn" id="btn-annotation" onclick="switchConfig('annotation')">
+          🏷️ Annotation Configuration
+        </button>
+      </div>
+    </section>
+
+    <!-- IoC Container Visual -->
+    <section class="container-visual" id="ioc-visual">
+      <div class="ioc-box">
+        <div class="ioc-label" id="ioc-label">ClassPathXmlApplicationContext</div>
+        <div class="ioc-file" id="ioc-file">📄 beans.xml</div>
+        <div class="ioc-arrow">⬇ loads beans</div>
+      </div>
+    </section>
+
+    <!-- Injection Type Tabs -->
+    <section class="injection-tabs">
+      <button class="inj-tab active" id="tab-constructor" onclick="switchInjection('constructor')">
+        🔧 Constructor Injection
+      </button>
+      <button class="inj-tab" id="tab-setter" onclick="switchInjection('setter')">
+        ✏️ Setter Injection
+      </button>
+    </section>
+
+    <!-- Cards -->
+    <section class="cards-section" id="cards-section">
+      <!-- Injected by JS -->
+    </section>
+
+    <!-- Flow Diagram -->
+    <section class="flow-section">
+      <h2 class="section-title">Injection Flow</h2>
+      <div class="flow" id="flow-diagram">
+        <!-- Injected by JS -->
+      </div>
+    </section>
+
+    <!-- Code Snippet -->
+    <section class="code-section">
+      <h2 class="section-title">Configuration Snippet</h2>
+      <div class="code-tabs">
+        <button class="code-tab active" id="ctab-config" onclick="switchCodeTab('config')">Config</button>
+        <button class="code-tab" id="ctab-pojo" onclick="switchCodeTab('pojo')">Student.java</button>
+        <button class="code-tab" id="ctab-main" onclick="switchCodeTab('main')">Main Class</button>
+      </div>
+      <pre class="code-block" id="code-display"></pre>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Spring Core · Dependency Injection Demo · Student Management System</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
